@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "bix_maniac",
+  "version": "${version}",
+  "name": "bix_maniac",
+  "description": "PvP/PvE помощник: боевой HUD, музыка боя, предупреждения о падении, суперинструмент.",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["ru.bix.maniac.BixManiacClient"]
+  },
+  "mixins": ["bix_maniac.mixins.json"],
+  "icon": "assets/bix_maniac/textures/gui/skull.png",
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

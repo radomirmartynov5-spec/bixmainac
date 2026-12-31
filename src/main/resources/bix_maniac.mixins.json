@@ -1,0 +1,20 @@
+{
+  "required": true,
+  "package": "ru.bix.maniac.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "ClientPlayNetworkHandlerMixin",
+    "ClientPlayerInteractionManagerMixin",
+    "HandledScreenAccessor",
+    "HeldItemRendererMixin",
+    "InGameOverlayRendererMixin",
+    "LivingEntityAccessor",
+    "LivingEntityMixin",
+    "MusicTrackerMixin",
+    "ParticleManagerMixin",
+    "RecipeBookScreenAccessor"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
